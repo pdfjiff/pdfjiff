@@ -10,6 +10,10 @@ The release workflow publishes the section that matches the tag as the GitHub re
 
 - `pdfjiff image-to-pdf`: ordered JPG, JPEG, JFIF, PNG, and WebP conversion with fit, A4, and Letter page layouts.
 
+### Changed
+
+- The crates' homepage is now <https://pdfjiff.com>, and the READMEs link to it.
+
 ## [0.1.0] - 2026-10-10
 
 First public release.

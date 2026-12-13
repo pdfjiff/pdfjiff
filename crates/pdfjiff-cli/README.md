@@ -19,5 +19,6 @@ Other install options include Homebrew, Scoop, a one-line installer, Docker and 
 
 - [Usage reference](https://github.com/pdfjiff/pdfjiff/blob/main/docs/usage.md): every option, the JSON schema, exit codes and error codes
 - [Changelog](https://github.com/pdfjiff/pdfjiff/blob/main/CHANGELOG.md)
+- [pdfjiff.com](https://pdfjiff.com): PDF tools in your browser, with nothing to install
 
 Licensed under either of [Apache-2.0](https://github.com/pdfjiff/pdfjiff/blob/main/LICENSE-APACHE) or [MIT](https://github.com/pdfjiff/pdfjiff/blob/main/LICENSE-MIT), at your option.

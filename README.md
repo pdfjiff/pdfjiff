@@ -5,6 +5,8 @@
 **Fast, private PDF tools for your terminal.**<br>
 Compress, merge, inspect and turn images into PDFs locally. No uploads, no accounts, no server. One small binary.
 
+[**pdfjiff.com**](https://pdfjiff.com) · [Install](#install) · [Usage](docs/usage.md) · [Changelog](CHANGELOG.md)
+
 [![CI](https://github.com/pdfjiff/pdfjiff/actions/workflows/ci.yml/badge.svg)](https://github.com/pdfjiff/pdfjiff/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/pdfjiff/pdfjiff?sort=semver&display_name=tag)](https://github.com/pdfjiff/pdfjiff/releases/latest)
 [![crates.io](https://img.shields.io/crates/v/pdfjiff-cli.svg)](https://crates.io/crates/pdfjiff-cli)
@@ -136,6 +138,10 @@ std::fs::write("combined.pdf", merger.try_finish()?)?;
 ```
 
 The library API is pre-1.0 and may change between minor versions. The [crate docs](https://docs.rs/pdfjiff-core) describe each type.
+
+## PDFJiff in your browser
+
+Nothing to install: **[pdfjiff.com](https://pdfjiff.com)** edits, compresses, merges, splits, converts and protects PDFs in a browser tab. Files are processed on your device and are not uploaded.
 
 ## Project status
 

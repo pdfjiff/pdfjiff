@@ -26,7 +26,7 @@ api() { run gh api -H "Accept: application/vnd.github+json" "$@"; }
 echo "== Repository profile"
 run gh repo edit "$REPO" \
     --description "Fast, private PDF compression, merging and inspection for your terminal. Local, offline, one binary." \
-    --homepage "https://github.com/$REPO#readme" \
+    --homepage "https://pdfjiff.com" \
     --enable-issues --enable-discussions --enable-wiki=false --enable-projects=false \
     --enable-squash-merge --enable-merge-commit=false --enable-rebase-merge=false \
     --delete-branch-on-merge --allow-update-branch \

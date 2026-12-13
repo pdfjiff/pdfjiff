@@ -8,7 +8,7 @@ edition = "2021"
 rust-version = "1.89"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/pdfjiff/pdfjiff"
-homepage = "https://github.com/pdfjiff/pdfjiff"
+homepage = "https://pdfjiff.com"
 
 [workspace.dependencies]
 # Keep this version equal to workspace.package.version when releasing.

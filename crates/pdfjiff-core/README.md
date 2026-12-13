@@ -31,4 +31,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 The API is pre-1.0 and may change between minor versions. The full API is documented on [docs.rs](https://docs.rs/pdfjiff-core).
 
+Project website: [pdfjiff.com](https://pdfjiff.com).
+
 Licensed under either of [Apache-2.0](https://github.com/pdfjiff/pdfjiff/blob/main/LICENSE-APACHE) or [MIT](https://github.com/pdfjiff/pdfjiff/blob/main/LICENSE-MIT), at your option.
